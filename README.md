@@ -22,4 +22,3 @@ brew upgrade vervids
 brew uninstall vervids
 brew untap ajeebtech/vervids
 ```
-
